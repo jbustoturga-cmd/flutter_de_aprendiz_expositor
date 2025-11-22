@@ -1,16 +1,51 @@
-# flutter_application_1
+# Flutter Assets y Navegación Demo
 
-A new Flutter project.
+Este proyecto es una demostración simple desarrollada en Flutter para mostrar:
 
-## Getting Started
+1. Cómo usar imágenes locales mediante assets.
+2. Cómo navegar entre pantallas usando Navigator.push() y Navigator.pop().
 
-This project is a starting point for a Flutter application.
+La aplicación contiene dos pantallas:
+- HomePage: pantalla principal con un botón para navegar.
+- ImagePage: pantalla que muestra dos imágenes cargadas desde assets y un botón para regresar.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Estructura del Proyecto
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+lib/
+│
+├── main.dart
+├── home_page.dart
+└── image_page.dart
+
+assets/
+└── images/
+├── logo.png
+└── perro.png
+
+
+---
+
+## Funcionamiento de la Aplicación
+
+### Pantalla Principal (HomePage)
+
+- Muestra un botón titulado "Ver imágenes".
+- Usa Navigator.push() para navegar hacia ImagePage.
+
+### Pantalla de Imágenes (ImagePage)
+
+- Muestra dos imágenes una al lado de la otra.
+- Incluye un botón para regresar al inicio usando Navigator.pop().
+
+---
+
+## Configuración de Assets
+
+En el archivo pubspec.yaml se declaran así:
+
+```yaml
+assets:
+  - assets/images/
+
